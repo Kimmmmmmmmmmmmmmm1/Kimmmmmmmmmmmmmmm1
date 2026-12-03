@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=243447&height=160&section=header&text=%EA%B9%80%EB%8F%99%ED%98%84&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=GAME%20DESIGN%20%7C%20LEVEL%20DESIGN%20%7C%20PRODUCT%20MANAGEMENT&descAlignY=72&descSize=16" alt="김동현 — 게임 기획, 레벨 디자인, 게임 사업" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=243447&height=160&section=header&text=%EA%B9%80%EB%8F%99%ED%98%84&fontSize=48&fontColor=ffffff&fontAlignY=42&desc=GAME%20DESIGN%20&descAlignY=72&descSize=16" alt="김동현 — 게임 기획, 레벨 디자인, 게임 사업" />
 </p>
 
 # 김동현
